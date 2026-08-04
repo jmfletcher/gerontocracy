@@ -1,0 +1,19 @@
+{
+  "n_rows": 278,
+  "n_ssa_sample": 105,
+  "mean_age": 57.60952380952381,
+  "mean_ex_remaining": 22.39247619047619,
+  "mean_cohort_survival": 0.7336279047619048,
+  "mean_period_qx": 0.015434561904761904,
+  "by_office_n": {
+    "house_majority_leader": 13,
+    "house_minority_leader": 14,
+    "house_speaker": 12,
+    "president": 13,
+    "senate_majority_leader": 19,
+    "senate_minority_leader": 19,
+    "vice_president": 15
+  },
+  "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/leaders_with_mortality.parquet",
+  "out_csv": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/leaders_with_mortality.csv"
+}

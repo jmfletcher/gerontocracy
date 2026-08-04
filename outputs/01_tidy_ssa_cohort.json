@@ -1,0 +1,22 @@
+{
+  "files": {
+    "male": {
+      "source": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/raw/ssa/ssa_cohort_male_alt2_TR2024.txt",
+      "source_bytes": 1000000,
+      "rows_raw": 12136,
+      "rows_complete": 12120,
+      "cohort_min": 1900,
+      "cohort_max": 2000,
+      "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/ssa_cohort_male.parquet"
+    },
+    "female": {
+      "source": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/raw/ssa/ssa_cohort_female_alt2_TR2024.txt",
+      "source_bytes": 1000000,
+      "rows_raw": 12037,
+      "rows_complete": 12000,
+      "cohort_min": 1900,
+      "cohort_max": 1999,
+      "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/ssa_cohort_female.parquet"
+    }
+  }
+}

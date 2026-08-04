@@ -1,0 +1,16 @@
+{
+  "n_rows": 325,
+  "by_office": {
+    "house_majority_leader": 28,
+    "house_minority_leader": 28,
+    "house_speaker": 66,
+    "president": 69,
+    "senate_majority_leader": 30,
+    "senate_minority_leader": 36,
+    "vice_president": 68
+  },
+  "missing_start": 3,
+  "missing_birth": 0,
+  "missing_qid": 21,
+  "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/leaders_raw.parquet"
+}

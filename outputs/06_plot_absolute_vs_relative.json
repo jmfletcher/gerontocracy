@@ -1,0 +1,31 @@
+{
+  "n_sample": 105,
+  "figures": [
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/absolute_age_by_office.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/absolute_vs_relative_panels.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/decade_means_panels.png"
+  ],
+  "slopes_table": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/trend_slopes.csv",
+  "pooled_slopes": [
+    {
+      "metric": "age_at_election",
+      "slope_per_year": 0.18000978858147076,
+      "n": 105
+    },
+    {
+      "metric": "ex_remaining",
+      "slope_per_year": -0.017127848514286004,
+      "n": 105
+    },
+    {
+      "metric": "cohort_survival",
+      "slope_per_year": 0.001781638518315267,
+      "n": 105
+    },
+    {
+      "metric": "period_qx",
+      "slope_per_year": 7.378645319649102e-05,
+      "n": 105
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "hmd_root": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/data/hmd_statistics_20251211",
+  "files": {
+    "male": {
+      "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/hmd_sweden_cohort_male.parquet",
+      "rows": 24885,
+      "cohort_min": 1727,
+      "cohort_max": 1966,
+      "n_cohorts": 240,
+      "cohorts_by_source": {
+        "hmd_cMx_1x1_life_table": 57,
+        "hmd_mltcoh_1x1": 183
+      }
+    },
+    "female": {
+      "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/hmd_sweden_cohort_female.parquet",
+      "rows": 24938,
+      "cohort_min": 1727,
+      "cohort_max": 1966,
+      "n_cohorts": 240,
+      "cohorts_by_source": {
+        "hmd_cMx_1x1_life_table": 57,
+        "hmd_mltcoh_1x1": 183
+      }
+    }
+  }
+}

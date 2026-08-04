@@ -1,0 +1,23 @@
+{
+  "n_presidents": 69,
+  "n_sweden_sample": 69,
+  "birth_year_range": [
+    1732,
+    1961
+  ],
+  "election_year_range": [
+    1789,
+    2025
+  ],
+  "sources": {
+    "hmd_cohort_plus_period_lexis": 52,
+    "hmd_cohort_plus_forecast": 17
+  },
+  "na_reasons": {
+    "ok": 69
+  },
+  "mean_age": 56.869565217391305,
+  "mean_ex_sweden": 18.75733269032923,
+  "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/presidents_sweden_mortality.parquet",
+  "out_csv": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/presidents_sweden_mortality.csv"
+}

@@ -1,0 +1,18 @@
+{
+  "files": {
+    "male": {
+      "rows": 23927,
+      "year_min": 1900,
+      "year_max": 2119,
+      "rows_from_lexis": 2207,
+      "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/ssa_period_male.parquet"
+    },
+    "female": {
+      "rows": 23868,
+      "year_min": 1900,
+      "year_max": 2118,
+      "rows_from_lexis": 2268,
+      "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/ssa_period_female.parquet"
+    }
+  }
+}

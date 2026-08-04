@@ -1,0 +1,87 @@
+{
+  "n": 69,
+  "measure": "p_die_4yr_sweden = 1 - l(x+4)/l(x) under Sweden HMD cohort life table for the president's birth cohort and inauguration age x",
+  "interpretation_note": "Counterfactual Swedish cohort mortality \u2014 not the historical US probability a given president would die in office.",
+  "mean_p_die_4yr_pct": 9.470381059702557,
+  "highlights": {
+    "Joe Biden_2021": {
+      "age": 78.0,
+      "p_die_1yr_pct": 3.78,
+      "p_die_4yr_pct": 16.29,
+      "ex_remaining": 10.29
+    },
+    "Ronald Reagan_1981": {
+      "age": 69.0,
+      "p_die_1yr_pct": 3.44,
+      "p_die_4yr_pct": 14.4,
+      "ex_remaining": 12.38
+    },
+    "Ronald Reagan_1985": {
+      "age": 73.0,
+      "p_die_1yr_pct": 4.76,
+      "p_die_4yr_pct": 20.12,
+      "ex_remaining": 10.12
+    },
+    "Bill Clinton_1993": {
+      "age": 46.0,
+      "p_die_1yr_pct": 0.28,
+      "p_die_4yr_pct": 1.24,
+      "ex_remaining": 35.97
+    },
+    "Bill Clinton_1997": {
+      "age": 50.0,
+      "p_die_1yr_pct": 0.38,
+      "p_die_4yr_pct": 1.61,
+      "ex_remaining": 32.39
+    },
+    "Donald Trump_2017": {
+      "age": 70.0,
+      "p_die_1yr_pct": 1.78,
+      "p_die_4yr_pct": 7.58,
+      "ex_remaining": 15.93
+    },
+    "Donald Trump_2025": {
+      "age": 78.0,
+      "p_die_1yr_pct": 3.46,
+      "p_die_4yr_pct": 15.39,
+      "ex_remaining": 10.38
+    },
+    "James Madison_1809": {
+      "age": 57.0,
+      "p_die_1yr_pct": 5.04,
+      "p_die_4yr_pct": 18.83,
+      "ex_remaining": 12.63
+    },
+    "Andrew Jackson_1829": {
+      "age": 61.0,
+      "p_die_1yr_pct": 5.35,
+      "p_die_4yr_pct": 21.25,
+      "ex_remaining": 11.08
+    },
+    "Barack Obama_2009": {
+      "age": 47.0,
+      "p_die_1yr_pct": 0.16,
+      "p_die_4yr_pct": 0.89,
+      "ex_remaining": 36.14
+    },
+    "Barack Obama_2013": {
+      "age": 51.0,
+      "p_die_1yr_pct": 0.27,
+      "p_die_4yr_pct": 1.26,
+      "ex_remaining": 32.44
+    },
+    "William Henry Harrison_1841": {
+      "age": 68.0,
+      "p_die_1yr_pct": 5.79,
+      "p_die_4yr_pct": 23.84,
+      "ex_remaining": 8.9
+    }
+  },
+  "figures": [
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/presidents_p_die_4yr_sweden.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/presidents_p_die_4yr_sweden_all_names.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/presidents_p_die_1yr_vs_4yr_sweden.png"
+  ],
+  "table": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/presidents_die_in_office_sweden.csv",
+  "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/presidents_die_in_office_sweden.parquet"
+}

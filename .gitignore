@@ -1,0 +1,8 @@
+.venv/
+.mplconfig/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/wikipedia/wiki_*.html
+data/raw/wikipedia/*_cache.json
+data/raw/wikipedia/wiki_title_to_qid.json

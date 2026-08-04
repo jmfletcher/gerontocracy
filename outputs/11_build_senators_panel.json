@@ -1,0 +1,13 @@
+{
+  "n_terms": 3990,
+  "n_people": 2019,
+  "election_year_range": [
+    1788,
+    2026
+  ],
+  "missing_birth": 82,
+  "missing_age": 82,
+  "n_female_terms": 143,
+  "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/senators_panel.parquet",
+  "source": "unitedstates/congress-legislators (historical + current YAML)"
+}

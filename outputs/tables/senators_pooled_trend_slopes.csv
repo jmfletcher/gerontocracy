@@ -1,0 +1,6 @@
+metric,label,n_years,slope_per_year,intercept,mean
+age_at_election,Mean absolute age at seating,169,0.0629080748995305,-68.1121278707276,51.57997667243349
+ex_remaining_sweden,Mean remaining Sweden cohort LE e(x),169,0.026584143210129675,-28.11003552691158,22.470308147235
+cohort_survival_sweden,Mean Sweden cohort survival l(x)/l(0),169,0.0019982440524817856,-3.243669419784676,0.558291400259187
+cohort_qx_sweden,Mean Sweden cohort q(x),169,-5.451651905494898e-05,0.12199463017662947,0.01826872680928785
+p_die_6yr_sweden,Mean P(die within 6-year Senate term),169,-0.0003099599904990289,0.7062012872824841,0.11645563624708936

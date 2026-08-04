@@ -1,0 +1,58 @@
+{
+  "n_terms_sweden": 3908,
+  "n_election_years_plotted": 169,
+  "election_year_range": [
+    1788,
+    2024
+  ],
+  "slopes": [
+    {
+      "metric": "age_at_election",
+      "label": "Mean absolute age at seating",
+      "n_years": 169,
+      "slope_per_year": 0.0629080748995305,
+      "intercept": -68.1121278707276,
+      "mean": 51.57997667243349
+    },
+    {
+      "metric": "ex_remaining_sweden",
+      "label": "Mean remaining Sweden cohort LE e(x)",
+      "n_years": 169,
+      "slope_per_year": 0.026584143210129675,
+      "intercept": -28.11003552691158,
+      "mean": 22.470308147235
+    },
+    {
+      "metric": "cohort_survival_sweden",
+      "label": "Mean Sweden cohort survival l(x)/l(0)",
+      "n_years": 169,
+      "slope_per_year": 0.0019982440524817856,
+      "intercept": -3.243669419784676,
+      "mean": 0.558291400259187
+    },
+    {
+      "metric": "cohort_qx_sweden",
+      "label": "Mean Sweden cohort q(x)",
+      "n_years": 169,
+      "slope_per_year": -5.451651905494898e-05,
+      "intercept": 0.12199463017662947,
+      "mean": 0.01826872680928785
+    },
+    {
+      "metric": "p_die_6yr_sweden",
+      "label": "Mean P(die within 6-year Senate term)",
+      "n_years": 169,
+      "slope_per_year": -0.0003099599904990289,
+      "intercept": 0.7062012872824841,
+      "mean": 0.11645563624708936
+    }
+  ],
+  "figures": [
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/senators_pooled_absolute_vs_relative.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/senators_pooled_p_die_6yr_sweden.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/senators_decade_age_vs_ex.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/senators_n_by_election_year.png"
+  ],
+  "pooled_table": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/senators_pooled_by_election_year.csv",
+  "min_n_per_year_for_plot": 3
+}

@@ -1,0 +1,29 @@
+{
+  "n_rows": 307,
+  "n_ssa_sample": 108,
+  "by_office": {
+    "house_majority_leader": 28,
+    "house_minority_leader": 28,
+    "house_speaker": 66,
+    "president": 69,
+    "senate_majority_leader": 30,
+    "senate_minority_leader": 36,
+    "vice_president": 50
+  },
+  "by_office_ssa": {
+    "house_majority_leader": 13,
+    "house_minority_leader": 14,
+    "house_speaker": 12,
+    "president": 19,
+    "senate_majority_leader": 18,
+    "senate_minority_leader": 17,
+    "vice_president": 15
+  },
+  "metric_na_reason_counts": {
+    "ok": 108,
+    "election_before_1900": 99,
+    "birth_before_1900": 97,
+    "missing_dates_or_age": 3
+  },
+  "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/leaders_panel.parquet"
+}

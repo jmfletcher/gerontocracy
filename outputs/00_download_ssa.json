@@ -1,0 +1,51 @@
+{
+  "raw_dir": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/raw/ssa",
+  "results": {
+    "ssa_cohort_male_alt2_TR2024.txt": {
+      "status": "already_present",
+      "bytes": 1000000,
+      "url": "https://www.ssa.gov/oact/HistEst/CohLifeTables/2024/CohLifeTables_M_Alt2_TR2024.txt"
+    },
+    "ssa_cohort_female_alt2_TR2024.txt": {
+      "status": "already_present",
+      "bytes": 1000000,
+      "url": "https://www.ssa.gov/oact/HistEst/CohLifeTables/2024/CohLifeTables_F_Alt2_TR2024.txt"
+    },
+    "ssa_period_male_hist_TR2024.txt": {
+      "status": "already_present",
+      "bytes": 1000000,
+      "url": "https://www.ssa.gov/oact/HistEst/PerLifeTables/2024/PerLifeTables_M_Hist_TR2024.txt"
+    },
+    "ssa_period_female_hist_TR2024.txt": {
+      "status": "already_present",
+      "bytes": 1000000,
+      "url": "https://www.ssa.gov/oact/HistEst/PerLifeTables/2024/PerLifeTables_F_Hist_TR2024.txt"
+    },
+    "ssa_period_male_alt2_TR2024.txt": {
+      "status": "already_present",
+      "bytes": 795458,
+      "url": "https://www.ssa.gov/oact/HistEst/PerLifeTables/2024/PerLifeTables_M_Alt2_TR2024.txt"
+    },
+    "ssa_period_female_alt2_TR2024.txt": {
+      "status": "already_present",
+      "bytes": 799352,
+      "url": "https://www.ssa.gov/oact/HistEst/PerLifeTables/2024/PerLifeTables_F_Alt2_TR2024.txt"
+    }
+  },
+  "present": [
+    "ssa_cohort_male_alt2_TR2024.txt",
+    "ssa_cohort_female_alt2_TR2024.txt",
+    "ssa_period_male_hist_TR2024.txt",
+    "ssa_period_female_hist_TR2024.txt",
+    "ssa_period_male_alt2_TR2024.txt",
+    "ssa_period_female_alt2_TR2024.txt"
+  ],
+  "missing": [],
+  "exactly_1mb_possibly_truncated": {
+    "ssa_cohort_male_alt2_TR2024.txt": 1000000,
+    "ssa_cohort_female_alt2_TR2024.txt": 1000000,
+    "ssa_period_male_hist_TR2024.txt": 1000000,
+    "ssa_period_female_hist_TR2024.txt": 1000000
+  },
+  "note": "Historical q(x) is assumption-invariant across TR alternatives; Alt2 used for projected cells. Truncated 1MB files still cover complete single-year ages for cohorts/years ~1900-2000; tidy scripts drop incomplete trailing groups and Lexis-fill period gaps."
+}

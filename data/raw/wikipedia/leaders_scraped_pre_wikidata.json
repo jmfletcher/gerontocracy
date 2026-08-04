@@ -1,0 +1,3252 @@
+[
+  {
+    "office":"house_majority_leader",
+    "person":"Sereno E. Payne",
+    "wiki_title":"Sereno E. Payne",
+    "election_or_start_date":"1903-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"James Mann",
+    "wiki_title":"James Robert Mann (Illinois)",
+    "election_or_start_date":"1911-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Frank W. Mondell",
+    "wiki_title":"Franklin Wheeler Mondell",
+    "election_or_start_date":"1919-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Nicholas Longworth",
+    "wiki_title":"Nicholas Longworth",
+    "election_or_start_date":"1923-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"John Q. Tilson",
+    "wiki_title":"John Q. Tilson",
+    "election_or_start_date":"1925-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Bertrand Snell",
+    "wiki_title":"Bertrand Snell",
+    "election_or_start_date":"1931-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Jo Byrns",
+    "wiki_title":"Jo Byrns",
+    "election_or_start_date":"1933-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"William B. Bankhead",
+    "wiki_title":"William B. Bankhead",
+    "election_or_start_date":"1935-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Sam Rayburn",
+    "wiki_title":"Sam Rayburn",
+    "election_or_start_date":"1936-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"John W. McCormack",
+    "wiki_title":"John W. McCormack",
+    "election_or_start_date":"1940-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Sam Rayburn",
+    "wiki_title":"Sam Rayburn",
+    "election_or_start_date":"1947-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"John W. McCormack",
+    "wiki_title":"John W. McCormack",
+    "election_or_start_date":"1949-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Sam Rayburn",
+    "wiki_title":"Sam Rayburn",
+    "election_or_start_date":"1953-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"John W. McCormack",
+    "wiki_title":"John W. McCormack",
+    "election_or_start_date":"1955-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Carl Albert",
+    "wiki_title":"Carl Albert",
+    "election_or_start_date":"1962-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Hale Boggs",
+    "wiki_title":"Hale Boggs",
+    "election_or_start_date":"1971-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Tip O'Neill",
+    "wiki_title":"Tip O'Neill",
+    "election_or_start_date":"1973-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Jim Wright",
+    "wiki_title":"Jim Wright",
+    "election_or_start_date":"1977-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Tom Foley",
+    "wiki_title":"Tom Foley",
+    "election_or_start_date":"1987-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Dick Gephardt",
+    "wiki_title":"Dick Gephardt",
+    "election_or_start_date":"1989-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Tom Foley",
+    "wiki_title":"Tom Foley",
+    "election_or_start_date":"1989-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Dick Gephardt",
+    "wiki_title":"Dick Gephardt",
+    "election_or_start_date":"1991-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Nancy Pelosi",
+    "wiki_title":"Nancy Pelosi",
+    "election_or_start_date":"2003-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Steny Hoyer",
+    "wiki_title":"Steny Hoyer",
+    "election_or_start_date":"2007-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Nancy Pelosi",
+    "wiki_title":"Nancy Pelosi",
+    "election_or_start_date":"2011-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Steny Hoyer",
+    "wiki_title":"Steny Hoyer",
+    "election_or_start_date":"2019-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Hakeem Jeffries",
+    "wiki_title":"Hakeem Jeffries",
+    "election_or_start_date":"2023-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_majority_leader",
+    "person":"Democratic leader",
+    "wiki_title":null,
+    "election_or_start_date":null,
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"John Sharp Williams",
+    "wiki_title":"John Sharp Williams",
+    "election_or_start_date":"1903-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Champ Clark",
+    "wiki_title":"Champ Clark",
+    "election_or_start_date":"1909-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Oscar Underwood",
+    "wiki_title":"Oscar Underwood",
+    "election_or_start_date":"1911-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Claude Kitchin",
+    "wiki_title":"Claude Kitchin",
+    "election_or_start_date":"1915-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Champ Clark",
+    "wiki_title":"Champ Clark",
+    "election_or_start_date":"1919-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Claude Kitchin",
+    "wiki_title":"Claude Kitchin",
+    "election_or_start_date":"1921-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Finis J. Garrett",
+    "wiki_title":"Finis J. Garrett",
+    "election_or_start_date":"1923-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"John Nance Garner",
+    "wiki_title":"John Nance Garner",
+    "election_or_start_date":"1929-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Henry T. Rainey",
+    "wiki_title":"Henry T. Rainey",
+    "election_or_start_date":"1931-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=R",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Bertrand Snell",
+    "wiki_title":"Bertrand Snell",
+    "election_or_start_date":"1933-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Joseph W. Martin Jr.",
+    "wiki_title":"Joseph W. Martin Jr.",
+    "election_or_start_date":"1939-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Charles A. Halleck",
+    "wiki_title":"Charles A. Halleck",
+    "election_or_start_date":"1947-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Joseph W. Martin Jr.",
+    "wiki_title":"Joseph W. Martin Jr.",
+    "election_or_start_date":"1949-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Charles A. Halleck",
+    "wiki_title":"Charles A. Halleck",
+    "election_or_start_date":"1953-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Joseph W. Martin Jr.",
+    "wiki_title":"Joseph W. Martin Jr.",
+    "election_or_start_date":"1955-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Charles A. Halleck",
+    "wiki_title":"Charles A. Halleck",
+    "election_or_start_date":"1959-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Gerald Ford",
+    "wiki_title":"Gerald Ford",
+    "election_or_start_date":"1965-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"John Rhodes",
+    "wiki_title":"John Jacob Rhodes",
+    "election_or_start_date":"1973-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Bob Michel",
+    "wiki_title":"Robert H. Michel",
+    "election_or_start_date":"1981-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Dick Armey",
+    "wiki_title":"Dick Armey",
+    "election_or_start_date":"1995-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Tom DeLay",
+    "wiki_title":"Tom DeLay",
+    "election_or_start_date":"2003-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Roy Blunt",
+    "wiki_title":"Roy Blunt",
+    "election_or_start_date":"2005-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Tom DeLay",
+    "wiki_title":"Tom DeLay",
+    "election_or_start_date":"2005-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"John Boehner",
+    "wiki_title":"John Boehner",
+    "election_or_start_date":"2006-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Eric Cantor",
+    "wiki_title":"Eric Cantor",
+    "election_or_start_date":"2011-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Kevin McCarthy",
+    "wiki_title":"Kevin McCarthy",
+    "election_or_start_date":"2014-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Steve Scalise",
+    "wiki_title":"Steve Scalise",
+    "election_or_start_date":"2023-01-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_minority_leader",
+    "person":"Republican leader",
+    "wiki_title":null,
+    "election_or_start_date":null,
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/Party_leaders_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list;maj=D",
+    "party":null
+  },
+  {
+    "office":"house_speaker",
+    "person":"Frederick Muhlenberg",
+    "wiki_title":"Frederick Muhlenberg",
+    "election_or_start_date":"1789-04-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Pro-Administration"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Jonathan Trumbull Jr.",
+    "wiki_title":"Jonathan Trumbull Jr.",
+    "election_or_start_date":"1791-10-24",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Pro-Administration"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Frederick Muhlenberg",
+    "wiki_title":"Frederick Muhlenberg",
+    "election_or_start_date":"1793-12-02",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Anti-Administration"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Jonathan Dayton",
+    "wiki_title":"Jonathan Dayton",
+    "election_or_start_date":"1795-12-07",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Federalist"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Theodore Sedgwick",
+    "wiki_title":"Theodore Sedgwick",
+    "election_or_start_date":"1799-12-02",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Federalist"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Nathaniel Macon",
+    "wiki_title":"Nathaniel Macon",
+    "election_or_start_date":"1801-12-07",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic- Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Joseph Bradley Varnum",
+    "wiki_title":"Joseph Bradley Varnum",
+    "election_or_start_date":"1807-10-26",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic- Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Henry Clay",
+    "wiki_title":"Henry Clay",
+    "election_or_start_date":"1811-11-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic- Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Langdon Cheves",
+    "wiki_title":"Langdon Cheves",
+    "election_or_start_date":"1814-01-19",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic- Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Henry Clay",
+    "wiki_title":"Henry Clay",
+    "election_or_start_date":"1815-12-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic- Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John W. Taylor",
+    "wiki_title":"John W. Taylor (politician)",
+    "election_or_start_date":"1820-11-15",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic- Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Philip P. Barbour",
+    "wiki_title":"Philip P. Barbour",
+    "election_or_start_date":"1821-12-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic- Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Henry Clay",
+    "wiki_title":"Henry Clay",
+    "election_or_start_date":"1823-12-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic- Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John W. Taylor",
+    "wiki_title":"John W. Taylor (politician)",
+    "election_or_start_date":"1825-12-05",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"National Republican (Pro-Adams)"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Andrew Stevenson",
+    "wiki_title":"Andrew Stevenson",
+    "election_or_start_date":"1827-12-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Jacksonian"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John Bell",
+    "wiki_title":"John Bell (Tennessee politician)",
+    "election_or_start_date":"1834-06-02",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Jacksonian"
+  },
+  {
+    "office":"house_speaker",
+    "person":"James K. Polk",
+    "wiki_title":"James K. Polk",
+    "election_or_start_date":"1835-12-07",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Jacksonian"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Robert M. T. Hunter",
+    "wiki_title":"Robert M. T. Hunter",
+    "election_or_start_date":"1839-12-16",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Whig"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John White",
+    "wiki_title":"John White (Kentucky politician)",
+    "election_or_start_date":"1841-05-31",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Whig"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John Winston Jones",
+    "wiki_title":"John Winston Jones",
+    "election_or_start_date":"1843-12-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John Wesley Davis",
+    "wiki_title":"John Wesley Davis",
+    "election_or_start_date":"1845-12-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Robert Charles Winthrop",
+    "wiki_title":"Robert Charles Winthrop",
+    "election_or_start_date":"1847-12-06",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Whig"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Howell Cobb",
+    "wiki_title":"Howell Cobb",
+    "election_or_start_date":"1849-12-22",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Linn Boyd",
+    "wiki_title":"Linn Boyd",
+    "election_or_start_date":"1851-12-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Nathaniel P. Banks",
+    "wiki_title":"Nathaniel P. Banks",
+    "election_or_start_date":"1856-02-02",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"American"
+  },
+  {
+    "office":"house_speaker",
+    "person":"James Lawrence Orr",
+    "wiki_title":"James Lawrence Orr",
+    "election_or_start_date":"1857-12-07",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"William Pennington",
+    "wiki_title":"William Pennington",
+    "election_or_start_date":"1860-02-01",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Galusha A. Grow",
+    "wiki_title":"Galusha A. Grow",
+    "election_or_start_date":"1861-07-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Schuyler Colfax",
+    "wiki_title":"Schuyler Colfax",
+    "election_or_start_date":"1863-12-07",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Theodore M. Pomeroy",
+    "wiki_title":"Theodore M. Pomeroy",
+    "election_or_start_date":"1869-03-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"James G. Blaine",
+    "wiki_title":"James G. Blaine",
+    "election_or_start_date":"1869-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Michael C. Kerr",
+    "wiki_title":"Michael C. Kerr",
+    "election_or_start_date":"1875-12-06",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Samuel J. Randall",
+    "wiki_title":"Samuel J. Randall",
+    "election_or_start_date":"1876-12-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"J. Warren Keifer",
+    "wiki_title":"J. Warren Keifer",
+    "election_or_start_date":"1881-12-05",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John G. Carlisle",
+    "wiki_title":"John G. Carlisle",
+    "election_or_start_date":"1883-12-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Thomas Brackett Reed",
+    "wiki_title":"Thomas Brackett Reed",
+    "election_or_start_date":"1889-12-02",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Charles Frederick Crisp",
+    "wiki_title":"Charles Frederick Crisp",
+    "election_or_start_date":"1891-12-08",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Thomas Brackett Reed",
+    "wiki_title":"Thomas Brackett Reed",
+    "election_or_start_date":"1895-12-02",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"David B. Henderson",
+    "wiki_title":"David B. Henderson",
+    "election_or_start_date":"1899-12-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Joseph Gurney Cannon",
+    "wiki_title":"Joseph Gurney Cannon",
+    "election_or_start_date":"1903-11-09",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Champ Clark",
+    "wiki_title":"Champ Clark",
+    "election_or_start_date":"1911-04-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Frederick H. Gillett",
+    "wiki_title":"Frederick H. Gillett",
+    "election_or_start_date":"1919-05-19",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Nicholas Longworth",
+    "wiki_title":"Nicholas Longworth",
+    "election_or_start_date":"1925-12-07",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John Nance Garner",
+    "wiki_title":"John Nance Garner",
+    "election_or_start_date":"1931-12-07",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Henry Thomas Rainey",
+    "wiki_title":"Henry Thomas Rainey",
+    "election_or_start_date":"1933-03-09",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Jo Byrns",
+    "wiki_title":"Jo Byrns",
+    "election_or_start_date":"1935-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"William B. Bankhead",
+    "wiki_title":"William B. Bankhead",
+    "election_or_start_date":"1936-06-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Sam Rayburn",
+    "wiki_title":"Sam Rayburn",
+    "election_or_start_date":"1940-09-16",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Joseph W. Martin Jr.",
+    "wiki_title":"Joseph W. Martin Jr.",
+    "election_or_start_date":"1947-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Sam Rayburn",
+    "wiki_title":"Sam Rayburn",
+    "election_or_start_date":"1949-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Joseph W. Martin Jr.",
+    "wiki_title":"Joseph W. Martin Jr.",
+    "election_or_start_date":"1953-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Sam Rayburn",
+    "wiki_title":"Sam Rayburn",
+    "election_or_start_date":"1955-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John W. McCormack",
+    "wiki_title":"John W. McCormack",
+    "election_or_start_date":"1962-01-10",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Carl Albert",
+    "wiki_title":"Carl Albert",
+    "election_or_start_date":"1971-01-21",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Tip O'Neill",
+    "wiki_title":"Tip O'Neill",
+    "election_or_start_date":"1977-01-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Jim Wright",
+    "wiki_title":"Jim Wright",
+    "election_or_start_date":"1987-01-06",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Tom Foley",
+    "wiki_title":"Tom Foley",
+    "election_or_start_date":"1989-06-06",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Newt Gingrich",
+    "wiki_title":"Newt Gingrich",
+    "election_or_start_date":"1995-01-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Dennis Hastert",
+    "wiki_title":"Dennis Hastert",
+    "election_or_start_date":"1999-01-06",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Nancy Pelosi",
+    "wiki_title":"Nancy Pelosi",
+    "election_or_start_date":"2007-01-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"John Boehner",
+    "wiki_title":"John Boehner",
+    "election_or_start_date":"2011-01-05",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Paul Ryan",
+    "wiki_title":"Paul Ryan",
+    "election_or_start_date":"2015-10-29",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Nancy Pelosi",
+    "wiki_title":"Nancy Pelosi",
+    "election_or_start_date":"2019-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Kevin McCarthy",
+    "wiki_title":"Kevin McCarthy",
+    "election_or_start_date":"2023-01-07",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"Mike Johnson",
+    "wiki_title":"Mike Johnson",
+    "election_or_start_date":"2023-10-25",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"house_speaker",
+    "person":"References:",
+    "wiki_title":null,
+    "election_or_start_date":null,
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_speakers_of_the_United_States_House_of_Representatives",
+    "scrape_notes":"wikipedia_list",
+    "party":"References:"
+  },
+  {
+    "office":"president",
+    "person":"George Washington",
+    "wiki_title":"George Washington",
+    "election_or_start_date":"1789-04-30",
+    "birth_date_hint":"1732-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"George Washington",
+    "wiki_title":"George Washington",
+    "election_or_start_date":"1793-04-30",
+    "birth_date_hint":"1732-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"John Adams",
+    "wiki_title":"John Adams",
+    "election_or_start_date":"1797-03-04",
+    "birth_date_hint":"1735-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Thomas Jefferson",
+    "wiki_title":"Thomas Jefferson",
+    "election_or_start_date":"1801-03-04",
+    "birth_date_hint":"1743-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Thomas Jefferson",
+    "wiki_title":"Thomas Jefferson",
+    "election_or_start_date":"1805-03-04",
+    "birth_date_hint":"1743-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"James Madison",
+    "wiki_title":"James Madison",
+    "election_or_start_date":"1809-03-04",
+    "birth_date_hint":"1751-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"James Madison",
+    "wiki_title":"James Madison",
+    "election_or_start_date":"1813-03-04",
+    "birth_date_hint":"1751-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"James Monroe",
+    "wiki_title":"James Monroe",
+    "election_or_start_date":"1817-03-04",
+    "birth_date_hint":"1758-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"James Monroe",
+    "wiki_title":"James Monroe",
+    "election_or_start_date":"1821-03-04",
+    "birth_date_hint":"1758-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"John Quincy Adams",
+    "wiki_title":"John Quincy Adams",
+    "election_or_start_date":"1825-03-04",
+    "birth_date_hint":"1767-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Andrew Jackson",
+    "wiki_title":"Andrew Jackson",
+    "election_or_start_date":"1829-03-04",
+    "birth_date_hint":"1767-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Andrew Jackson",
+    "wiki_title":"Andrew Jackson",
+    "election_or_start_date":"1833-03-04",
+    "birth_date_hint":"1767-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Martin Van Buren",
+    "wiki_title":"Martin Van Buren",
+    "election_or_start_date":"1837-03-04",
+    "birth_date_hint":"1782-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"William Henry Harrison",
+    "wiki_title":"William Henry Harrison",
+    "election_or_start_date":"1841-03-04",
+    "birth_date_hint":"1773-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"John Tyler",
+    "wiki_title":"John Tyler",
+    "election_or_start_date":"1841-04-04",
+    "birth_date_hint":"1790-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"James K. Polk",
+    "wiki_title":"James K. Polk",
+    "election_or_start_date":"1845-03-04",
+    "birth_date_hint":"1795-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Zachary Taylor",
+    "wiki_title":"Zachary Taylor",
+    "election_or_start_date":"1849-03-04",
+    "birth_date_hint":"1784-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Millard Fillmore",
+    "wiki_title":"Millard Fillmore",
+    "election_or_start_date":"1850-07-09",
+    "birth_date_hint":"1800-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Franklin Pierce",
+    "wiki_title":"Franklin Pierce",
+    "election_or_start_date":"1853-03-04",
+    "birth_date_hint":"1804-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"James Buchanan",
+    "wiki_title":"James Buchanan",
+    "election_or_start_date":"1857-03-04",
+    "birth_date_hint":"1791-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Abraham Lincoln",
+    "wiki_title":"Abraham Lincoln",
+    "election_or_start_date":"1861-03-04",
+    "birth_date_hint":"1809-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Abraham Lincoln",
+    "wiki_title":"Abraham Lincoln",
+    "election_or_start_date":"1865-03-04",
+    "birth_date_hint":"1809-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Andrew Johnson",
+    "wiki_title":"Andrew Johnson",
+    "election_or_start_date":"1865-04-15",
+    "birth_date_hint":"1808-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Ulysses S. Grant",
+    "wiki_title":"Ulysses S. Grant",
+    "election_or_start_date":"1869-03-04",
+    "birth_date_hint":"1822-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Ulysses S. Grant",
+    "wiki_title":"Ulysses S. Grant",
+    "election_or_start_date":"1873-03-04",
+    "birth_date_hint":"1822-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Rutherford B. Hayes",
+    "wiki_title":"Rutherford B. Hayes",
+    "election_or_start_date":"1877-03-04",
+    "birth_date_hint":"1822-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"James A. Garfield",
+    "wiki_title":"James A. Garfield",
+    "election_or_start_date":"1881-03-04",
+    "birth_date_hint":"1831-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Chester A. Arthur",
+    "wiki_title":"Chester A. Arthur",
+    "election_or_start_date":"1881-09-19",
+    "birth_date_hint":"1829-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Grover Cleveland",
+    "wiki_title":"Grover Cleveland",
+    "election_or_start_date":"1885-03-04",
+    "birth_date_hint":"1837-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Benjamin Harrison",
+    "wiki_title":"Benjamin Harrison",
+    "election_or_start_date":"1889-03-04",
+    "birth_date_hint":"1833-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Grover Cleveland",
+    "wiki_title":"Grover Cleveland",
+    "election_or_start_date":"1893-03-04",
+    "birth_date_hint":"1837-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"William McKinley",
+    "wiki_title":"William McKinley",
+    "election_or_start_date":"1897-03-04",
+    "birth_date_hint":"1843-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"William McKinley",
+    "wiki_title":"William McKinley",
+    "election_or_start_date":"1901-03-04",
+    "birth_date_hint":"1843-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Theodore Roosevelt",
+    "wiki_title":"Theodore Roosevelt",
+    "election_or_start_date":"1901-09-14",
+    "birth_date_hint":"1858-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Theodore Roosevelt",
+    "wiki_title":"Theodore Roosevelt",
+    "election_or_start_date":"1905-09-14",
+    "birth_date_hint":"1858-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"William Howard Taft",
+    "wiki_title":"William Howard Taft",
+    "election_or_start_date":"1909-03-04",
+    "birth_date_hint":"1857-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Woodrow Wilson",
+    "wiki_title":"Woodrow Wilson",
+    "election_or_start_date":"1913-03-04",
+    "birth_date_hint":"1856-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Woodrow Wilson",
+    "wiki_title":"Woodrow Wilson",
+    "election_or_start_date":"1917-03-04",
+    "birth_date_hint":"1856-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Warren G. Harding",
+    "wiki_title":"Warren G. Harding",
+    "election_or_start_date":"1921-03-04",
+    "birth_date_hint":"1865-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Calvin Coolidge",
+    "wiki_title":"Calvin Coolidge",
+    "election_or_start_date":"1923-08-02",
+    "birth_date_hint":"1872-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Calvin Coolidge",
+    "wiki_title":"Calvin Coolidge",
+    "election_or_start_date":"1927-08-02",
+    "birth_date_hint":"1872-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Herbert Hoover",
+    "wiki_title":"Herbert Hoover",
+    "election_or_start_date":"1929-03-04",
+    "birth_date_hint":"1874-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Franklin D. Roosevelt",
+    "wiki_title":"Franklin D. Roosevelt",
+    "election_or_start_date":"1933-03-04",
+    "birth_date_hint":"1882-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Franklin D. Roosevelt",
+    "wiki_title":"Franklin D. Roosevelt",
+    "election_or_start_date":"1937-03-04",
+    "birth_date_hint":"1882-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Franklin D. Roosevelt",
+    "wiki_title":"Franklin D. Roosevelt",
+    "election_or_start_date":"1941-03-04",
+    "birth_date_hint":"1882-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_3",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Franklin D. Roosevelt",
+    "wiki_title":"Franklin D. Roosevelt",
+    "election_or_start_date":"1945-03-04",
+    "birth_date_hint":"1882-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_4",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Harry S. Truman",
+    "wiki_title":"Harry S. Truman",
+    "election_or_start_date":"1945-04-12",
+    "birth_date_hint":"1884-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Harry S. Truman",
+    "wiki_title":"Harry S. Truman",
+    "election_or_start_date":"1949-04-12",
+    "birth_date_hint":"1884-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Dwight D. Eisenhower",
+    "wiki_title":"Dwight D. Eisenhower",
+    "election_or_start_date":"1953-01-20",
+    "birth_date_hint":"1890-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Dwight D. Eisenhower",
+    "wiki_title":"Dwight D. Eisenhower",
+    "election_or_start_date":"1957-01-20",
+    "birth_date_hint":"1890-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"John F. Kennedy",
+    "wiki_title":"John F. Kennedy",
+    "election_or_start_date":"1961-01-20",
+    "birth_date_hint":"1917-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Lyndon B. Johnson",
+    "wiki_title":"Lyndon B. Johnson",
+    "election_or_start_date":"1963-11-22",
+    "birth_date_hint":"1908-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Lyndon B. Johnson",
+    "wiki_title":"Lyndon B. Johnson",
+    "election_or_start_date":"1967-11-22",
+    "birth_date_hint":"1908-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Richard Nixon",
+    "wiki_title":"Richard Nixon",
+    "election_or_start_date":"1969-01-20",
+    "birth_date_hint":"1913-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Richard Nixon",
+    "wiki_title":"Richard Nixon",
+    "election_or_start_date":"1973-01-20",
+    "birth_date_hint":"1913-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Gerald Ford",
+    "wiki_title":"Gerald Ford",
+    "election_or_start_date":"1974-08-09",
+    "birth_date_hint":"1913-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Jimmy Carter",
+    "wiki_title":"Jimmy Carter",
+    "election_or_start_date":"1977-01-20",
+    "birth_date_hint":"1924-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Ronald Reagan",
+    "wiki_title":"Ronald Reagan",
+    "election_or_start_date":"1981-01-20",
+    "birth_date_hint":"1911-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Ronald Reagan",
+    "wiki_title":"Ronald Reagan",
+    "election_or_start_date":"1985-01-20",
+    "birth_date_hint":"1911-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"George H. W. Bush",
+    "wiki_title":"George H. W. Bush",
+    "election_or_start_date":"1989-01-20",
+    "birth_date_hint":"1924-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Bill Clinton",
+    "wiki_title":"Bill Clinton",
+    "election_or_start_date":"1993-01-20",
+    "birth_date_hint":"1946-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Bill Clinton",
+    "wiki_title":"Bill Clinton",
+    "election_or_start_date":"1997-01-20",
+    "birth_date_hint":"1946-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"George W. Bush",
+    "wiki_title":"George W. Bush",
+    "election_or_start_date":"2001-01-20",
+    "birth_date_hint":"1946-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"George W. Bush",
+    "wiki_title":"George W. Bush",
+    "election_or_start_date":"2005-01-20",
+    "birth_date_hint":"1946-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Barack Obama",
+    "wiki_title":"Barack Obama",
+    "election_or_start_date":"2009-01-20",
+    "birth_date_hint":"1961-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Barack Obama",
+    "wiki_title":"Barack Obama",
+    "election_or_start_date":"2013-01-20",
+    "birth_date_hint":"1961-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list;expanded_term_2",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Donald Trump",
+    "wiki_title":"Donald Trump",
+    "election_or_start_date":"2017-01-20",
+    "birth_date_hint":"1946-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Joe Biden",
+    "wiki_title":"Joe Biden",
+    "election_or_start_date":"2021-01-20",
+    "birth_date_hint":"1942-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"president",
+    "person":"Donald Trump",
+    "wiki_title":"Donald Trump",
+    "election_or_start_date":"2025-01-20",
+    "birth_date_hint":"1946-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Arthur P. Gorman",
+    "wiki_title":"Arthur_P._Gorman",
+    "election_or_start_date":"1893-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"John W. Kern",
+    "wiki_title":"John_W._Kern",
+    "election_or_start_date":"1913-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Thomas S. Martin",
+    "wiki_title":"Thomas_S._Martin",
+    "election_or_start_date":"1917-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Henry Cabot Lodge",
+    "wiki_title":"Henry_Cabot_Lodge",
+    "election_or_start_date":"1919-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Charles Curtis",
+    "wiki_title":"Charles_Curtis",
+    "election_or_start_date":"1924-11-28",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"James E. Watson",
+    "wiki_title":"James_Eli_Watson",
+    "election_or_start_date":"1929-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Joseph T. Robinson",
+    "wiki_title":"Joseph_Taylor_Robinson",
+    "election_or_start_date":"1933-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Alben W. Barkley",
+    "wiki_title":"Alben_W._Barkley",
+    "election_or_start_date":"1937-07-22",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Wallace H. White",
+    "wiki_title":"Wallace_H._White",
+    "election_or_start_date":"1947-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Scott W. Lucas",
+    "wiki_title":"Scott_W._Lucas",
+    "election_or_start_date":"1949-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Ernest McFarland",
+    "wiki_title":"Ernest_McFarland",
+    "election_or_start_date":"1951-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Robert A. Taft",
+    "wiki_title":"Robert_A._Taft",
+    "election_or_start_date":"1953-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"William Knowland",
+    "wiki_title":"William_Knowland",
+    "election_or_start_date":"1953-08-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Lyndon B. Johnson",
+    "wiki_title":"Lyndon_B._Johnson",
+    "election_or_start_date":"1955-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Mike Mansfield",
+    "wiki_title":"Mike_Mansfield",
+    "election_or_start_date":"1961-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Robert Byrd",
+    "wiki_title":"Robert_Byrd",
+    "election_or_start_date":"1977-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Howard Baker",
+    "wiki_title":"Howard_Baker",
+    "election_or_start_date":"1981-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Bob Dole",
+    "wiki_title":"Bob_Dole",
+    "election_or_start_date":"1985-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Robert Byrd",
+    "wiki_title":"Robert_Byrd",
+    "election_or_start_date":"1987-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"George Mitchell",
+    "wiki_title":"George_J._Mitchell",
+    "election_or_start_date":"1989-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Bob Dole",
+    "wiki_title":"Bob_Dole",
+    "election_or_start_date":"1995-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Trent Lott",
+    "wiki_title":"Trent_Lott",
+    "election_or_start_date":"1996-06-12",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Tom Daschle",
+    "wiki_title":"Tom_Daschle",
+    "election_or_start_date":"2001-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Trent Lott",
+    "wiki_title":"Trent_Lott",
+    "election_or_start_date":"2001-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Tom Daschle",
+    "wiki_title":"Tom_Daschle",
+    "election_or_start_date":"2001-06-06",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Bill Frist",
+    "wiki_title":"Bill_Frist",
+    "election_or_start_date":"2003-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Harry Reid",
+    "wiki_title":"Harry_Reid",
+    "election_or_start_date":"2007-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Mitch McConnell",
+    "wiki_title":"Mitch_McConnell",
+    "election_or_start_date":"2015-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"Chuck Schumer",
+    "wiki_title":"Chuck_Schumer",
+    "election_or_start_date":"2021-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_majority_leader",
+    "person":"John Thune",
+    "wiki_title":"John_Thune",
+    "election_or_start_date":"2025-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Arthur P. Gorman",
+    "wiki_title":"Arthur_P._Gorman",
+    "election_or_start_date":"1889-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"David Turpie",
+    "wiki_title":"David_Turpie",
+    "election_or_start_date":"1898-04-29",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"James K. Jones",
+    "wiki_title":"James_K._Jones",
+    "election_or_start_date":"1899-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Arthur P. Gorman",
+    "wiki_title":"Arthur_P._Gorman",
+    "election_or_start_date":"1903-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Joseph C. S. Blackburn",
+    "wiki_title":"Joseph_Clay_Stiles_Blackburn",
+    "election_or_start_date":"1906-06-09",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Charles A. Culberson",
+    "wiki_title":"Charles_Allen_Culberson",
+    "election_or_start_date":"1907-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Hernando D. Money",
+    "wiki_title":"Hernando_Money",
+    "election_or_start_date":"1909-12-09",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Thomas S. Martin",
+    "wiki_title":"Thomas_S._Martin",
+    "election_or_start_date":"1911-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Jacob H. Gallinger",
+    "wiki_title":"Jacob_Harold_Gallinger",
+    "election_or_start_date":"1913-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Henry Cabot Lodge",
+    "wiki_title":"Henry_Cabot_Lodge",
+    "election_or_start_date":"1918-08-25",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Thomas S. Martin",
+    "wiki_title":"Thomas_S._Martin",
+    "election_or_start_date":"1919-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Oscar Underwood",
+    "wiki_title":"Oscar_Underwood",
+    "election_or_start_date":"1920-04-27",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Joseph T. Robinson",
+    "wiki_title":"Joseph_Taylor_Robinson",
+    "election_or_start_date":"1923-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Charles L. McNary",
+    "wiki_title":"Charles_L._McNary",
+    "election_or_start_date":"1933-03-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Wallace H. White",
+    "wiki_title":"Wallace_H._White",
+    "election_or_start_date":"1943-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Alben W. Barkley",
+    "wiki_title":"Alben_W._Barkley",
+    "election_or_start_date":"1947-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Kenneth S. Wherry",
+    "wiki_title":"Kenneth_S._Wherry",
+    "election_or_start_date":"1949-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Styles Bridges",
+    "wiki_title":"Styles_Bridges",
+    "election_or_start_date":"1952-01-08",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Lyndon B. Johnson",
+    "wiki_title":"Lyndon_B._Johnson",
+    "election_or_start_date":"1953-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"William Knowland",
+    "wiki_title":"William_Knowland",
+    "election_or_start_date":"1955-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Everett Dirksen",
+    "wiki_title":"Everett_Dirksen",
+    "election_or_start_date":"1959-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Hugh Scott",
+    "wiki_title":"Hugh_Scott",
+    "election_or_start_date":"1969-09-24",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Howard Baker",
+    "wiki_title":"Howard_Baker",
+    "election_or_start_date":"1977-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Robert Byrd",
+    "wiki_title":"Robert_Byrd",
+    "election_or_start_date":"1981-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Bob Dole",
+    "wiki_title":"Bob_Dole",
+    "election_or_start_date":"1987-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Tom Daschle",
+    "wiki_title":"Tom_Daschle",
+    "election_or_start_date":"1995-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Trent Lott",
+    "wiki_title":"Trent_Lott",
+    "election_or_start_date":"2001-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Tom Daschle",
+    "wiki_title":"Tom_Daschle",
+    "election_or_start_date":"2001-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Trent Lott",
+    "wiki_title":"Trent_Lott",
+    "election_or_start_date":"2001-06-06",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Tom Daschle",
+    "wiki_title":"Tom_Daschle",
+    "election_or_start_date":"2003-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Harry Reid",
+    "wiki_title":"Harry_Reid",
+    "election_or_start_date":"2005-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Mitch McConnell",
+    "wiki_title":"Mitch_McConnell",
+    "election_or_start_date":"2007-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Harry Reid",
+    "wiki_title":"Harry_Reid",
+    "election_or_start_date":"2015-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Chuck Schumer",
+    "wiki_title":"Chuck_Schumer",
+    "election_or_start_date":"2017-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Mitch McConnell",
+    "wiki_title":"Mitch_McConnell",
+    "election_or_start_date":"2021-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"senate_minority_leader",
+    "person":"Chuck Schumer",
+    "wiki_title":"Chuck_Schumer",
+    "election_or_start_date":"2025-01-03",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/www.senate.gov\/senators\/majority-minority-leaders.htm",
+    "scrape_notes":"senate_gov_official_list",
+    "party":null
+  },
+  {
+    "office":"vice_president",
+    "person":"John Adams",
+    "wiki_title":"John Adams",
+    "election_or_start_date":"1789-04-21",
+    "birth_date_hint":"1735-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Pro-Administration"
+  },
+  {
+    "office":"vice_president",
+    "person":"Thomas Jefferson",
+    "wiki_title":"Thomas Jefferson",
+    "election_or_start_date":"1797-03-04",
+    "birth_date_hint":"1743-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic-Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Aaron Burr",
+    "wiki_title":"Aaron Burr",
+    "election_or_start_date":"1801-03-04",
+    "birth_date_hint":"1756-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic-Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"George Clinton",
+    "wiki_title":"George Clinton (vice president)",
+    "election_or_start_date":"1805-03-04",
+    "birth_date_hint":"1739-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic-Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant April 20, 1812 \u2013 March 4, 1813",
+    "wiki_title":null,
+    "election_or_start_date":"1812-04-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant April 20, 1812 \u2013 March 4, 1813"
+  },
+  {
+    "office":"vice_president",
+    "person":"Elbridge Gerry",
+    "wiki_title":"Elbridge Gerry",
+    "election_or_start_date":"1813-03-04",
+    "birth_date_hint":"1744-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic-Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant November 23, 1814 \u2013 March 4, 1817",
+    "wiki_title":null,
+    "election_or_start_date":"1814-11-23",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant November 23, 1814 \u2013 March 4, 1817"
+  },
+  {
+    "office":"vice_president",
+    "person":"Daniel D. Tompkins",
+    "wiki_title":"Daniel D. Tompkins",
+    "election_or_start_date":"1817-03-04",
+    "birth_date_hint":"1774-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic-Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"John C. Calhoun",
+    "wiki_title":"John C. Calhoun",
+    "election_or_start_date":"1825-03-04",
+    "birth_date_hint":"1782-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic-Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant December 28, 1832 \u2013 March 4, 1833",
+    "wiki_title":null,
+    "election_or_start_date":"1832-12-28",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant December 28, 1832 \u2013 March 4, 1833"
+  },
+  {
+    "office":"vice_president",
+    "person":"Martin Van Buren",
+    "wiki_title":"Martin Van Buren",
+    "election_or_start_date":"1833-03-04",
+    "birth_date_hint":"1782-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Richard Mentor Johnson",
+    "wiki_title":"Richard Mentor Johnson",
+    "election_or_start_date":"1837-03-04",
+    "birth_date_hint":"1780-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"John Tyler",
+    "wiki_title":"John Tyler",
+    "election_or_start_date":"1841-03-04",
+    "birth_date_hint":"1790-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Whig"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant April 4, 1841 \u2013 March 4, 1845",
+    "wiki_title":null,
+    "election_or_start_date":"1841-04-04",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant April 4, 1841 \u2013 March 4, 1845"
+  },
+  {
+    "office":"vice_president",
+    "person":"George M. Dallas",
+    "wiki_title":"George M. Dallas",
+    "election_or_start_date":"1845-03-04",
+    "birth_date_hint":"1792-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Millard Fillmore",
+    "wiki_title":"Millard Fillmore",
+    "election_or_start_date":"1849-03-04",
+    "birth_date_hint":"1800-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Whig"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant July 9, 1850 \u2013 March 4, 1853",
+    "wiki_title":null,
+    "election_or_start_date":"1850-07-09",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant July 9, 1850 \u2013 March 4, 1853"
+  },
+  {
+    "office":"vice_president",
+    "person":"William R. King",
+    "wiki_title":"William R. King",
+    "election_or_start_date":"1853-03-04",
+    "birth_date_hint":"1786-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant April 18, 1853 \u2013 March 4, 1857",
+    "wiki_title":null,
+    "election_or_start_date":"1853-04-18",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant April 18, 1853 \u2013 March 4, 1857"
+  },
+  {
+    "office":"vice_president",
+    "person":"John C. Breckinridge",
+    "wiki_title":"John C. Breckinridge",
+    "election_or_start_date":"1857-03-04",
+    "birth_date_hint":"1821-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Hannibal Hamlin",
+    "wiki_title":"Hannibal Hamlin",
+    "election_or_start_date":"1861-03-04",
+    "birth_date_hint":"1809-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Andrew Johnson",
+    "wiki_title":"Andrew Johnson",
+    "election_or_start_date":"1865-03-04",
+    "birth_date_hint":"1808-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"National Union"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant April 15, 1865 \u2013 March 4, 1869",
+    "wiki_title":null,
+    "election_or_start_date":"1865-04-15",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant April 15, 1865 \u2013 March 4, 1869"
+  },
+  {
+    "office":"vice_president",
+    "person":"Schuyler Colfax",
+    "wiki_title":"Schuyler Colfax",
+    "election_or_start_date":"1869-03-04",
+    "birth_date_hint":"1823-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Henry Wilson",
+    "wiki_title":"Henry Wilson",
+    "election_or_start_date":"1873-03-04",
+    "birth_date_hint":"1812-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant November 22, 1875 \u2013 March 4, 1877",
+    "wiki_title":null,
+    "election_or_start_date":"1875-11-22",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant November 22, 1875 \u2013 March 4, 1877"
+  },
+  {
+    "office":"vice_president",
+    "person":"William A. Wheeler",
+    "wiki_title":"William A. Wheeler",
+    "election_or_start_date":"1877-03-04",
+    "birth_date_hint":"1819-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Chester A. Arthur",
+    "wiki_title":"Chester A. Arthur",
+    "election_or_start_date":"1881-03-04",
+    "birth_date_hint":"1829-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant September 19, 1881 \u2013 March 4, 1885",
+    "wiki_title":null,
+    "election_or_start_date":"1881-09-19",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant September 19, 1881 \u2013 March 4, 1885"
+  },
+  {
+    "office":"vice_president",
+    "person":"Thomas A. Hendricks",
+    "wiki_title":"Thomas A. Hendricks",
+    "election_or_start_date":"1885-03-04",
+    "birth_date_hint":"1819-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant November 25, 1885 \u2013 March 4, 1889",
+    "wiki_title":null,
+    "election_or_start_date":"1885-11-25",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant November 25, 1885 \u2013 March 4, 1889"
+  },
+  {
+    "office":"vice_president",
+    "person":"Levi P. Morton",
+    "wiki_title":"Levi P. Morton",
+    "election_or_start_date":"1889-03-04",
+    "birth_date_hint":"1824-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Adlai Stevenson I",
+    "wiki_title":"Adlai Stevenson I",
+    "election_or_start_date":"1893-03-04",
+    "birth_date_hint":"1835-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Garret Hobart",
+    "wiki_title":"Garret Hobart",
+    "election_or_start_date":"1897-03-04",
+    "birth_date_hint":"1844-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant November 21, 1899 \u2013 March 4, 1901",
+    "wiki_title":null,
+    "election_or_start_date":"1899-11-21",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant November 21, 1899 \u2013 March 4, 1901"
+  },
+  {
+    "office":"vice_president",
+    "person":"Theodore Roosevelt",
+    "wiki_title":"Theodore Roosevelt",
+    "election_or_start_date":"1901-03-04",
+    "birth_date_hint":"1858-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant September 14, 1901 \u2013 March 4, 1905",
+    "wiki_title":null,
+    "election_or_start_date":"1901-09-14",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant September 14, 1901 \u2013 March 4, 1905"
+  },
+  {
+    "office":"vice_president",
+    "person":"Charles W. Fairbanks",
+    "wiki_title":"Charles W. Fairbanks",
+    "election_or_start_date":"1905-03-04",
+    "birth_date_hint":"1852-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"James S. Sherman",
+    "wiki_title":"James S. Sherman",
+    "election_or_start_date":"1909-03-04",
+    "birth_date_hint":"1855-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant October 30, 1912 \u2013 March 4, 1913",
+    "wiki_title":null,
+    "election_or_start_date":"1912-10-30",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant October 30, 1912 \u2013 March 4, 1913"
+  },
+  {
+    "office":"vice_president",
+    "person":"Thomas R. Marshall",
+    "wiki_title":"Thomas R. Marshall",
+    "election_or_start_date":"1913-03-04",
+    "birth_date_hint":"1854-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Calvin Coolidge",
+    "wiki_title":"Calvin Coolidge",
+    "election_or_start_date":"1921-03-04",
+    "birth_date_hint":"1872-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant August 2, 1923 \u2013 March 4, 1925",
+    "wiki_title":null,
+    "election_or_start_date":"1923-08-02",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant August 2, 1923 \u2013 March 4, 1925"
+  },
+  {
+    "office":"vice_president",
+    "person":"Charles G. Dawes",
+    "wiki_title":"Charles G. Dawes",
+    "election_or_start_date":"1925-03-04",
+    "birth_date_hint":"1865-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Charles Curtis",
+    "wiki_title":"Charles Curtis",
+    "election_or_start_date":"1929-03-04",
+    "birth_date_hint":"1860-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"John Nance Garner",
+    "wiki_title":"John Nance Garner",
+    "election_or_start_date":"1933-03-04",
+    "birth_date_hint":"1868-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Henry A. Wallace",
+    "wiki_title":"Henry A. Wallace",
+    "election_or_start_date":"1941-01-20",
+    "birth_date_hint":"1888-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Harry S. Truman",
+    "wiki_title":"Harry S. Truman",
+    "election_or_start_date":"1945-01-20",
+    "birth_date_hint":"1884-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant April 12, 1945 \u2013 January 20, 1949",
+    "wiki_title":null,
+    "election_or_start_date":"1945-04-12",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant April 12, 1945 \u2013 January 20, 1949"
+  },
+  {
+    "office":"vice_president",
+    "person":"Alben W. Barkley",
+    "wiki_title":"Alben W. Barkley",
+    "election_or_start_date":"1949-01-20",
+    "birth_date_hint":"1877-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Richard Nixon",
+    "wiki_title":"Richard Nixon",
+    "election_or_start_date":"1953-01-20",
+    "birth_date_hint":"1913-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Lyndon B. Johnson",
+    "wiki_title":"Lyndon B. Johnson",
+    "election_or_start_date":"1961-01-20",
+    "birth_date_hint":"1908-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant November 22, 1963 \u2013 January 20, 1965",
+    "wiki_title":null,
+    "election_or_start_date":"1963-11-22",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant November 22, 1963 \u2013 January 20, 1965"
+  },
+  {
+    "office":"vice_president",
+    "person":"Hubert Humphrey",
+    "wiki_title":"Hubert Humphrey",
+    "election_or_start_date":"1965-01-20",
+    "birth_date_hint":"1911-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Spiro Agnew",
+    "wiki_title":"Spiro Agnew",
+    "election_or_start_date":"1969-01-20",
+    "birth_date_hint":"1918-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Gerald Ford",
+    "wiki_title":"Gerald Ford",
+    "election_or_start_date":"1973-12-06",
+    "birth_date_hint":"1913-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant October 10 \u2013 December 6, 1973",
+    "wiki_title":null,
+    "election_or_start_date":"1973-12-06",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant October 10 \u2013 December 6, 1973"
+  },
+  {
+    "office":"vice_president",
+    "person":"Nelson Rockefeller",
+    "wiki_title":"Nelson Rockefeller",
+    "election_or_start_date":"1974-12-19",
+    "birth_date_hint":"1908-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Office vacant August 9 \u2013 December 19, 1974",
+    "wiki_title":null,
+    "election_or_start_date":"1974-12-19",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Office vacant August 9 \u2013 December 19, 1974"
+  },
+  {
+    "office":"vice_president",
+    "person":"Walter Mondale",
+    "wiki_title":"Walter Mondale",
+    "election_or_start_date":"1977-01-20",
+    "birth_date_hint":"1928-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"George H. W. Bush",
+    "wiki_title":"George H. W. Bush",
+    "election_or_start_date":"1981-01-20",
+    "birth_date_hint":"1924-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Dan Quayle",
+    "wiki_title":"Dan Quayle",
+    "election_or_start_date":"1989-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Al Gore",
+    "wiki_title":"Al Gore",
+    "election_or_start_date":"1993-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Dick Cheney",
+    "wiki_title":"Dick Cheney",
+    "election_or_start_date":"2001-01-20",
+    "birth_date_hint":"1941-01-01",
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Joe Biden",
+    "wiki_title":"Joe Biden",
+    "election_or_start_date":"2009-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"Mike Pence",
+    "wiki_title":"Mike Pence",
+    "election_or_start_date":"2017-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  },
+  {
+    "office":"vice_president",
+    "person":"Kamala Harris",
+    "wiki_title":"Kamala Harris",
+    "election_or_start_date":"2021-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Democratic"
+  },
+  {
+    "office":"vice_president",
+    "person":"JD Vance",
+    "wiki_title":"JD Vance",
+    "election_or_start_date":"2025-01-20",
+    "birth_date_hint":null,
+    "source_url":"https:\/\/en.wikipedia.org\/wiki\/List_of_vice_presidents_of_the_United_States",
+    "scrape_notes":"wikipedia_list",
+    "party":"Republican"
+  }
+]

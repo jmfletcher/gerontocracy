@@ -1,0 +1,49 @@
+{
+  "n_terms": 185,
+  "n_senate": 66,
+  "n_house": 119,
+  "by_office": {
+    "house_majority_leader": 27,
+    "house_minority_leader": 27,
+    "house_speaker": 65,
+    "senate_majority_leader": 30,
+    "senate_minority_leader": 36
+  },
+  "senate_years": 44,
+  "house_years": 78,
+  "mean_senate_p_die_6yr": 0.12986250423982557,
+  "mean_house_p_die_2yr": 0.0329147466502503,
+  "mean_senate_age": 60.72727272727273,
+  "mean_house_age": 53.81512605042017,
+  "slopes": {
+    "senate_p_die_6yr": {
+      "slope_pp_per_year": -0.08465403833558979,
+      "intercept": 179.12743574646794,
+      "n_years": 44
+    },
+    "house_p_die_2yr": {
+      "slope_pp_per_year": -0.006563496911114646,
+      "intercept": 15.62170811535978,
+      "n_years": 78
+    }
+  },
+  "age_slopes": {
+    "senate_mean_age": {
+      "slope_years_per_year": 0.020227635000679083,
+      "intercept": 21.54079247325768,
+      "n_years": 44
+    },
+    "house_mean_age": {
+      "slope_years_per_year": 0.09587156057691852,
+      "intercept": -131.6862912974724,
+      "n_years": 78
+    }
+  },
+  "figures": [
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/leadership_p_die_2yr_6yr_sweden.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/leadership_absolute_age.png"
+  ],
+  "table": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/leadership_sweden_mortality.csv",
+  "pooled_table": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/leadership_pooled_p_die_by_election_year.csv",
+  "note": "Senate series = 6yr; House series = 2yr (chamber term lengths)"
+}

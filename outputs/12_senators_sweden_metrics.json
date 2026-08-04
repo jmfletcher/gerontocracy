@@ -1,0 +1,15 @@
+{
+  "n_terms": 3990,
+  "n_sweden_sample": 3908,
+  "n_with_p_die_6yr": 3908,
+  "mean_forecast_share_6yr": 0.019959058341862845,
+  "election_year_range": [
+    1788,
+    2026
+  ],
+  "mean_age": 53.329324462640734,
+  "mean_p_die_6yr": 0.11507179595961171,
+  "extension": "Missing cohort ages filled with Sweden period Lexis q(x); years after last period year use held-forward latest period age schedule.",
+  "out": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/data/intermediate/senators_sweden_mortality.parquet",
+  "out_csv": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/senators_sweden_mortality.csv"
+}

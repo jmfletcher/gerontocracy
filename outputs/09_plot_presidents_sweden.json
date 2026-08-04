@@ -1,0 +1,54 @@
+{
+  "n_plotted": 69,
+  "n_with_sweden_ex": 69,
+  "n_with_sweden_qx": 69,
+  "figures": [
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/presidents_sweden_absolute_vs_relative.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/presidents_absolute_age.png",
+    "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/figures/presidents_sweden_relative_metrics.png"
+  ],
+  "slopes_table": "/Users/jasonfletcher/Dropbox/AI Agents/Cursor Projects/Longevity Paper Factory/projects/gerontocracy/outputs/tables/presidents_sweden_trend_slopes.csv",
+  "slopes": [
+    {
+      "metric": "age_at_election",
+      "label": "Absolute age at start",
+      "n": 69,
+      "slope_per_year": 0.016399059564702428,
+      "intercept": 25.60036130798253,
+      "year_min": 1789,
+      "year_max": 2025,
+      "mean": 56.869565217391305
+    },
+    {
+      "metric": "ex_remaining_sweden",
+      "label": "Remaining Sweden cohort LE e(x)",
+      "n": 69,
+      "slope_per_year": 0.046476686968166474,
+      "intercept": -69.86293215518897,
+      "year_min": 1789,
+      "year_max": 2025,
+      "mean": 18.75733269032923
+    },
+    {
+      "metric": "cohort_survival_sweden",
+      "label": "Sweden cohort survival l(x)/l(0)",
+      "n": 69,
+      "slope_per_year": 0.0022726423250033524,
+      "intercept": -3.8032973034974145,
+      "year_min": 1789,
+      "year_max": 2025,
+      "mean": 0.5301046207593386
+    },
+    {
+      "metric": "cohort_qx_sweden",
+      "label": "Sweden cohort q(x) at start age",
+      "n": 69,
+      "slope_per_year": -0.00012961751183574125,
+      "intercept": 0.2695966835859452,
+      "year_min": 1789,
+      "year_max": 2025,
+      "mean": 0.02244614474981539
+    }
+  ],
+  "reference": "Sweden HMD cohort (mltcoh_1x1; cMx_1x1 life table when mltcoh ends)"
+}
